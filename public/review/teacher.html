@@ -85,7 +85,7 @@ td.n{text-align:right;white-space:nowrap}
 
 <section class="card">
 <h2>학생별 결과</h2>
-<div class="scroll"><table><thead><tr><th>번호</th><th>이름</th><th>점수(65점)</th><th>정답률</th><th>제출 시각</th><th>틀린 빈칸</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="scroll"><table><thead><tr><th>번호</th><th>이름</th><th>점수(60점)</th><th>정답률</th><th>제출 시각</th><th>틀린 빈칸</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
 <p class="note">'다시 보게 하기'를 누르면 그 학생의 답안이 지워지고, 같은 번호와 이름으로 다시 응시할 수 있어요.</p>
 </section>
 
@@ -174,7 +174,7 @@ $('swShow').onclick = () => setCfg('showScore', $('swShow'));
 $('swPrac').onclick = () => setCfg('practice', $('swPrac'));
 
 function table() {
-  const head = ['번호', '이름', '점수(65점)', '맞힌 빈칸', '제출 시각', '틀린 빈칸'].concat(D.q.map((q, i) => (i + 1) + '번 ' + q.ans));
+  const head = ['번호', '이름', '점수(60점)', '맞힌 빈칸', '제출 시각', '틀린 빈칸'].concat(D.q.map((q, i) => (i + 1) + '번 ' + q.ans));
   const body = D.results.map(r => [r.num, r.name, r.score, r.right, new Date(r.at).toLocaleString('ko-KR'), r.wrong.join(' ')]
     .concat(D.q.map((q, i) => (r.marks[i] ? '○ ' : '✕ ') + (r.answers[i].filter(v => v.trim()).join(' ') || '(빈칸)'))));
   return [head].concat(body);
