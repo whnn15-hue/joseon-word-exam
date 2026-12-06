@@ -14,3 +14,8 @@
 - `/unit1/` 시험, `/unit1/practice.html` 연습(초성 힌트, 문단마다 두 번 기회), `/unit1/teacher.html` 결과
 - 문제와 정답: `lib/unit1.mjs`, 서버: `netlify/functions/unit1.mts`
 - 선생님 화면에서 시험 열기, 점수 공개, 연습하기 열기를 켜고 끌 수 있음 (시험 중에는 연습하기를 닫기)
+
+## 사회 진단검사 대비 쪽지시험 (빈칸 65개)
+- 2026학년도 5-2 사회과 성취수준 진단검사 20문항이 묻는 핵심 개념을 빈칸 채우기로 정리 (문항을 그대로 옮기지 않음)
+- `/review/` 시험, `/review/practice.html` 연습, `/review/teacher.html` 결과
+- 문제와 정답: `lib/review.mjs`, 서버: `netlify/functions/review.mts`
