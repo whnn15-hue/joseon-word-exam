@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>진단검사 대비 쪽지시험 결과 (선생님용)</title>
+<title>사회 총정리 쪽지시험 결과 (선생님용)</title>
 <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gowun+Dodum&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#eef1ee;--paper:#fff;--ink:#1b2422;--soft:#5d6b67;--line:#d9e0dc;--band:#173b35;--red:#d4372c;--teal:#1d7a6c;--tealbg:#e3f4f0;--redbg:#fdecea;--gold:#e9b949}
@@ -57,7 +57,7 @@ td.n{text-align:right;white-space:nowrap}
 </style>
 </head>
 <body>
-<header><h1>진단검사 대비 쪽지시험 결과</h1><p>선생님만 보는 화면이에요. 이 주소는 학생에게 주지 마세요.</p></header>
+<header><h1>사회 총정리 쪽지시험 결과</h1><p>선생님만 보는 화면이에요. 이 주소는 학생에게 주지 마세요.</p></header>
 <main>
 <section class="card" id="login">
 <h2>선생님 비밀번호</h2>
@@ -182,7 +182,7 @@ function table() {
 $('csv').onclick = () => {
   const csv = table().map(row => row.map(c => '"' + String(c).replace(/"/g, '""') + '"').join(',')).join('\r\n');
   const url = URL.createObjectURL(new Blob(['﻿' + csv], { type: 'text/csv;charset=utf-8' }));
-  const a = document.createElement('a'); a.href = url; a.download = '진단검사대비_쪽지시험결과.csv'; document.body.appendChild(a); a.click(); a.remove();
+  const a = document.createElement('a'); a.href = url; a.download = '사회총정리_쪽지시험결과.csv'; document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 };
 $('copy').onclick = async () => {
